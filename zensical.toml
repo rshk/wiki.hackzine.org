@@ -1,0 +1,41 @@
+[project]
+site_name = "Hackzine Wiki"
+site_url = "https://wiki.hackzine.org"
+site_author = "Sam Santi"
+copyright = "&copy; 2008-2026 Sam Santi"
+
+[project.theme]
+variant = "classic"
+favicon = "img/favicon.png"
+
+# [project.theme.palette]
+# primary = "deep orange"
+# accent = "blue"
+
+# Palette toggle for automatic mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+# Palette toggle for light mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+primary = "deep orange"
+accent = "blue"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+primary = "deep orange"
+accent = "blue"
+
+[project.plugins.redirects.redirect_maps]
+#"sysadmin/kvm-convert-images.html" = "sysadmin/kvm-convert-images.md"
+"sysadmin/kvm-convert-images.html.md" = "sysadmin/kvm-convert-images.md"  # does not work
