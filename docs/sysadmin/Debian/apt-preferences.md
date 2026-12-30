@@ -1,4 +1,4 @@
-# Debian: apt preferences
+# APT preferences
 
 !!! warning "Warning: this is a very old article"
     This page was likely written before or around 2014.
