@@ -41,6 +41,5 @@ toggle.name = "Switch to light mode"
 primary = "deep orange"
 accent = "blue"
 
-[project.plugins.redirects.redirect_maps]
-#"sysadmin/kvm-convert-images.html" = "sysadmin/kvm-convert-images.md"
-"sysadmin/kvm-convert-images.html.md" = "sysadmin/kvm-convert-images.md"  # does not work
+# [project.plugins.redirects.redirect_maps]
+# "old.md" = "new.md"
