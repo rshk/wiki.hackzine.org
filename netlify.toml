@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "make prodbuild"
+  publish = "site"
