@@ -3,6 +3,11 @@ site_name = "Hackzine Wiki"
 site_url = "https://wiki.hackzine.org"
 site_author = "Sam Santi"
 copyright = "&copy; 2008-2026 Sam Santi"
+repo_url = "https://github.com/rshk/wiki.hackzine.org"
+repo_name = "rshk/wiki.hackzine.org"
+# repo = "fontawesome/brands/git-alt"
+repo = "fontawesome/brands/github"
+
 
 [project.theme]
 variant = "classic"
